@@ -1,0 +1,255 @@
+2026-03-04 12:24:25,921 - __main__ - INFO - Database initialized successfully
+2026-03-04 12:24:25,953 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-04 12:24:25,953 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-04 12:24:25,958 - werkzeug - INFO -  * Restarting with stat
+2026-03-04 12:24:26,535 - __main__ - INFO - Database initialized successfully
+2026-03-04 12:24:26,553 - werkzeug - WARNING -  * Debugger is active!
+2026-03-04 12:24:26,557 - werkzeug - INFO -  * Debugger PIN: 918-173-332
+2026-03-04 12:25:23,482 - __main__ - INFO - Database initialized successfully
+2026-03-04 12:25:23,512 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-04 12:25:23,512 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-04 12:25:23,514 - werkzeug - INFO -  * Restarting with stat
+2026-03-04 12:25:24,094 - __main__ - INFO - Database initialized successfully
+2026-03-04 12:25:24,110 - werkzeug - WARNING -  * Debugger is active!
+2026-03-04 12:25:24,112 - werkzeug - INFO -  * Debugger PIN: 918-173-332
+2026-03-04 12:26:01,324 - __main__ - INFO - Database initialized successfully
+2026-03-04 12:26:01,354 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-04 12:26:01,354 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-04 12:26:01,356 - werkzeug - INFO -  * Restarting with stat
+2026-03-04 12:26:02,197 - __main__ - INFO - Database initialized successfully
+2026-03-04 12:26:02,216 - werkzeug - WARNING -  * Debugger is active!
+2026-03-04 12:26:02,218 - werkzeug - INFO -  * Debugger PIN: 918-173-332
+2026-03-04 12:28:52,901 - werkzeug - INFO -  * Detected change in 'D:\\daily study websit\\app.py', reloading
+2026-03-04 12:28:52,987 - werkzeug - INFO -  * Restarting with stat
+2026-03-04 12:28:53,649 - __main__ - INFO - Database initialized successfully
+2026-03-04 12:28:53,667 - werkzeug - WARNING -  * Debugger is active!
+2026-03-04 12:28:53,669 - werkzeug - INFO -  * Debugger PIN: 918-173-332
+2026-03-04 12:29:18,209 - __main__ - INFO - Database initialized successfully
+2026-03-04 12:29:18,238 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-04 12:29:18,239 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-04 12:29:18,240 - werkzeug - INFO -  * Restarting with stat
+2026-03-04 12:29:18,845 - __main__ - INFO - Database initialized successfully
+2026-03-04 12:29:18,860 - werkzeug - WARNING -  * Debugger is active!
+2026-03-04 12:29:18,862 - werkzeug - INFO -  * Debugger PIN: 918-173-332
+2026-03-04 12:29:24,699 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 12:29:24] "GET / HTTP/1.1" 200 -
+2026-03-04 12:29:25,064 - __main__ - WARNING - 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-04 12:29:25,067 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 12:29:25] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-03-04 12:29:34,709 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 12:29:34] "GET /signup HTTP/1.1" 200 -
+2026-03-04 12:30:01,438 - flask_wtf.csrf - INFO - The CSRF token is missing.
+2026-03-04 12:30:01,438 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 12:30:01] "[31m[1mPOST /signup HTTP/1.1[0m" 400 -
+2026-03-04 12:30:34,549 - flask_wtf.csrf - INFO - The CSRF token is missing.
+2026-03-04 12:30:34,549 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 12:30:34] "[31m[1mPOST /signup HTTP/1.1[0m" 400 -
+2026-03-04 12:31:21,948 - __main__ - INFO - Database initialized successfully
+2026-03-04 12:31:21,987 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-04 12:31:21,988 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-04 12:31:21,989 - werkzeug - INFO -  * Restarting with stat
+2026-03-04 12:31:22,561 - __main__ - INFO - Database initialized successfully
+2026-03-04 12:31:22,579 - werkzeug - WARNING -  * Debugger is active!
+2026-03-04 12:31:22,581 - werkzeug - INFO -  * Debugger PIN: 918-173-332
+2026-03-04 12:31:27,292 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 12:31:27] "GET / HTTP/1.1" 200 -
+2026-03-04 12:31:33,549 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 12:31:33] "GET /signup HTTP/1.1" 200 -
+2026-03-04 12:31:57,002 - flask_wtf.csrf - INFO - The CSRF token is missing.
+2026-03-04 12:31:57,003 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 12:31:57] "[31m[1mPOST /signup HTTP/1.1[0m" 400 -
+2026-03-04 12:32:01,368 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 12:32:01] "GET / HTTP/1.1" 200 -
+2026-03-04 12:32:10,302 - flask_wtf.csrf - INFO - The CSRF token is missing.
+2026-03-04 12:32:10,303 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 12:32:10] "[31m[1mPOST / HTTP/1.1[0m" 400 -
+2026-03-04 12:34:02,975 - __main__ - INFO - Database initialized successfully
+2026-03-04 12:34:03,008 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-04 12:34:03,008 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-04 12:34:03,010 - werkzeug - INFO -  * Restarting with stat
+2026-03-04 12:34:03,573 - __main__ - INFO - Database initialized successfully
+2026-03-04 12:34:03,592 - werkzeug - WARNING -  * Debugger is active!
+2026-03-04 12:34:03,594 - werkzeug - INFO -  * Debugger PIN: 918-173-332
+2026-03-04 12:34:06,403 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 12:34:06] "GET / HTTP/1.1" 200 -
+2026-03-04 12:34:06,587 - __main__ - WARNING - 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-04 12:34:06,590 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 12:34:06] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-03-04 12:34:09,075 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 12:34:09] "GET /signup HTTP/1.1" 200 -
+2026-03-04 12:34:29,380 - __main__ - INFO - New user registered: Dhanush
+2026-03-04 12:34:29,382 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 12:34:29] "[32mPOST /signup HTTP/1.1[0m" 302 -
+2026-03-04 12:34:29,387 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 12:34:29] "GET / HTTP/1.1" 200 -
+2026-03-04 12:34:33,537 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 12:34:33] "[32mPOST / HTTP/1.1[0m" 302 -
+2026-03-04 12:34:33,543 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 12:34:33] "GET / HTTP/1.1" 200 -
+2026-03-04 12:34:46,039 - __main__ - WARNING - Failed login attempt for: Dhanush
+2026-03-04 12:34:46,040 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 12:34:46] "[32mPOST / HTTP/1.1[0m" 302 -
+2026-03-04 12:34:46,045 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 12:34:46] "GET / HTTP/1.1" 200 -
+2026-03-04 12:34:58,206 - __main__ - INFO - User logged in: Dhanush
+2026-03-04 12:34:58,222 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 12:34:58] "[32mPOST / HTTP/1.1[0m" 302 -
+2026-03-04 12:34:58,305 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 12:34:58] "GET /dashboard HTTP/1.1" 200 -
+2026-03-04 12:35:16,241 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 12:35:16] "GET /profile HTTP/1.1" 200 -
+2026-03-04 12:35:25,672 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 12:35:25] "GET /dashboard HTTP/1.1" 200 -
+2026-03-04 12:35:27,392 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 12:35:27] "GET /goals HTTP/1.1" 200 -
+2026-03-04 12:35:33,706 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 12:35:33] "GET /dashboard HTTP/1.1" 200 -
+2026-03-04 12:35:34,844 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 12:35:34] "[32mGET /chart?type=daily HTTP/1.1[0m" 302 -
+2026-03-04 12:35:34,856 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 12:35:34] "GET /dashboard HTTP/1.1" 200 -
+2026-03-04 12:35:36,251 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 12:35:36] "[32mGET /chart?type=daily HTTP/1.1[0m" 302 -
+2026-03-04 12:35:36,263 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 12:35:36] "GET /dashboard HTTP/1.1" 200 -
+2026-03-04 12:35:44,633 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 12:35:44] "[32mGET /chart?type=topic HTTP/1.1[0m" 302 -
+2026-03-04 12:35:44,643 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 12:35:44] "GET /dashboard HTTP/1.1" 200 -
+2026-03-04 12:35:47,456 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 12:35:47] "[32mGET /chart?type=weekly HTTP/1.1[0m" 302 -
+2026-03-04 12:35:47,467 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 12:35:47] "GET /dashboard HTTP/1.1" 200 -
+2026-03-04 12:35:48,943 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 12:35:48] "[32mGET /chart?type=daily HTTP/1.1[0m" 302 -
+2026-03-04 12:35:48,952 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 12:35:48] "GET /dashboard HTTP/1.1" 200 -
+2026-03-04 12:49:31,078 - __main__ - INFO - Database initialized successfully
+2026-03-04 12:49:31,110 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-04 12:49:31,111 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-04 12:49:31,111 - werkzeug - INFO -  * Restarting with stat
+2026-03-04 12:49:32,137 - __main__ - INFO - Database initialized successfully
+2026-03-04 12:49:32,167 - werkzeug - WARNING -  * Debugger is active!
+2026-03-04 12:49:32,170 - werkzeug - INFO -  * Debugger PIN: 918-173-332
+2026-03-04 12:49:33,746 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 12:49:33] "GET / HTTP/1.1" 200 -
+2026-03-04 12:49:33,900 - __main__ - WARNING - 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-04 12:49:33,910 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 12:49:33] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-03-04 12:49:46,002 - __main__ - INFO - User logged in: Dhanush
+2026-03-04 12:49:46,008 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 12:49:46] "[32mPOST / HTTP/1.1[0m" 302 -
+2026-03-04 12:49:46,076 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 12:49:46] "GET /dashboard HTTP/1.1" 200 -
+2026-03-04 12:50:01,701 - __main__ - INFO - Study record added for Dhanush: java - 2.0h
+2026-03-04 12:50:01,717 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 12:50:01] "POST /dashboard HTTP/1.1" 200 -
+2026-03-04 12:50:14,791 - matplotlib.category - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-03-04 12:50:14,793 - matplotlib.category - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-03-04 12:50:15,166 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 12:50:15] "GET /chart?type=weekly HTTP/1.1" 200 -
+2026-03-04 12:50:29,263 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 12:50:29] "GET /dashboard HTTP/1.1" 200 -
+2026-03-04 19:31:54,775 - __main__ - INFO - Database initialized successfully
+2026-03-04 19:31:54,869 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-04 19:31:54,870 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-04 19:31:54,872 - werkzeug - INFO -  * Restarting with stat
+2026-03-04 19:31:55,985 - __main__ - INFO - Database initialized successfully
+2026-03-04 19:31:56,021 - werkzeug - WARNING -  * Debugger is active!
+2026-03-04 19:31:56,029 - werkzeug - INFO -  * Debugger PIN: 918-173-332
+2026-03-04 19:32:00,055 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 19:32:00] "GET / HTTP/1.1" 200 -
+2026-03-04 19:32:00,231 - __main__ - WARNING - 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-04 19:32:00,251 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 19:32:00] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-03-04 19:32:16,771 - __main__ - INFO - User logged in: Dhanush
+2026-03-04 19:32:16,772 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 19:32:16] "[32mPOST / HTTP/1.1[0m" 302 -
+2026-03-04 19:32:16,805 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 19:32:16] "GET /dashboard HTTP/1.1" 200 -
+2026-03-04 19:32:31,305 - matplotlib.category - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-03-04 19:32:31,309 - matplotlib.category - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-03-04 19:32:31,935 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 19:32:31] "GET /chart?type=daily HTTP/1.1" 200 -
+2026-03-04 19:32:40,883 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 19:32:40] "GET /chart?type=topic HTTP/1.1" 200 -
+2026-03-04 19:32:44,731 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 19:32:44] "[35m[1mGET /export HTTP/1.1[0m" 500 -
+2026-03-04 19:32:44,835 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 19:32:44] "GET /export?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2026-03-04 19:32:44,888 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 19:32:44] "GET /export?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2026-03-04 19:32:46,894 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 19:32:46] "GET /export?__debugger__=yes&cmd=resource&f=console.png&s=2CWNbjkxPH7bz4zFVmlA HTTP/1.1" 200 -
+2026-03-04 19:32:46,905 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 19:32:46] "GET /export?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2026-03-04 19:32:49,929 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 19:32:49] "GET /settings HTTP/1.1" 200 -
+2026-03-04 19:32:54,412 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 19:32:54] "POST /settings HTTP/1.1" 200 -
+2026-03-04 19:33:02,343 - __main__ - INFO - Daily goal updated for Dhanush: 2h
+2026-03-04 19:33:02,351 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 19:33:02] "POST /settings HTTP/1.1" 200 -
+2026-03-04 19:33:20,342 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 19:33:20] "GET /dashboard HTTP/1.1" 200 -
+2026-03-04 19:33:23,952 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 19:33:23] "GET /goals HTTP/1.1" 200 -
+2026-03-04 19:33:24,970 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 19:33:24] "GET /dashboard HTTP/1.1" 200 -
+2026-03-04 19:33:25,996 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 19:33:25] "GET /profile HTTP/1.1" 200 -
+2026-03-04 19:33:40,465 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 19:33:40] "[35m[1mGET /export HTTP/1.1[0m" 500 -
+2026-03-04 19:33:40,478 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 19:33:40] "[36mGET /export?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2026-03-04 19:33:40,499 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 19:33:40] "[36mGET /export?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2026-03-04 19:33:40,533 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 19:33:40] "[36mGET /export?__debugger__=yes&cmd=resource&f=console.png&s=2CWNbjkxPH7bz4zFVmlA HTTP/1.1[0m" 304 -
+2026-03-04 19:33:44,210 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 19:33:44] "GET /settings HTTP/1.1" 200 -
+2026-03-04 19:33:47,362 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 19:33:47] "GET /dashboard HTTP/1.1" 200 -
+2026-03-04 19:33:49,104 - matplotlib.category - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-03-04 19:33:49,106 - matplotlib.category - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-03-04 19:33:49,422 - werkzeug - INFO - 127.0.0.1 - - [04/Mar/2026 19:33:49] "GET /chart?type=daily HTTP/1.1" 200 -
+2026-03-05 22:17:00,376 - __main__ - INFO - Database initialized successfully
+2026-03-05 22:17:00,442 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-05 22:17:00,442 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-05 22:17:00,444 - werkzeug - INFO -  * Restarting with stat
+2026-03-05 22:17:01,331 - __main__ - INFO - Database initialized successfully
+2026-03-05 22:17:01,350 - werkzeug - WARNING -  * Debugger is active!
+2026-03-05 22:17:01,354 - werkzeug - INFO -  * Debugger PIN: 918-173-332
+2026-03-05 22:17:12,144 - werkzeug - INFO - 127.0.0.1 - - [05/Mar/2026 22:17:12] "GET / HTTP/1.1" 200 -
+2026-03-05 22:17:12,316 - __main__ - WARNING - 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-05 22:17:12,342 - werkzeug - INFO - 127.0.0.1 - - [05/Mar/2026 22:17:12] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-03-05 22:17:25,086 - werkzeug - INFO - 127.0.0.1 - - [05/Mar/2026 22:17:25] "GET /signup HTTP/1.1" 200 -
+2026-03-05 22:17:31,876 - werkzeug - INFO - 127.0.0.1 - - [05/Mar/2026 22:17:31] "GET / HTTP/1.1" 200 -
+2026-03-05 22:17:46,180 - __main__ - INFO - User logged in: Dhanush
+2026-03-05 22:17:46,182 - werkzeug - INFO - 127.0.0.1 - - [05/Mar/2026 22:17:46] "[32mPOST / HTTP/1.1[0m" 302 -
+2026-03-05 22:17:46,261 - werkzeug - INFO - 127.0.0.1 - - [05/Mar/2026 22:17:46] "GET /dashboard HTTP/1.1" 200 -
+2026-03-05 22:18:18,250 - __main__ - INFO - Study record added for Dhanush: python - 2.0h
+2026-03-05 22:18:18,255 - werkzeug - INFO - 127.0.0.1 - - [05/Mar/2026 22:18:18] "POST /dashboard HTTP/1.1" 200 -
+2026-03-05 22:18:29,815 - werkzeug - INFO - 127.0.0.1 - - [05/Mar/2026 22:18:29] "[35m[1mGET /export HTTP/1.1[0m" 500 -
+2026-03-05 22:18:30,592 - werkzeug - INFO - 127.0.0.1 - - [05/Mar/2026 22:18:30] "[36mGET /export?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2026-03-05 22:18:30,599 - werkzeug - INFO - 127.0.0.1 - - [05/Mar/2026 22:18:30] "[36mGET /export?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2026-03-05 22:18:30,651 - werkzeug - INFO - 127.0.0.1 - - [05/Mar/2026 22:18:30] "GET /export?__debugger__=yes&cmd=resource&f=console.png&s=M8b3r0EXcz8nuJROkCzm HTTP/1.1" 200 -
+2026-03-05 22:18:35,493 - werkzeug - INFO - 127.0.0.1 - - [05/Mar/2026 22:18:35] "GET /dashboard HTTP/1.1" 200 -
+2026-03-05 22:18:43,946 - werkzeug - INFO - 127.0.0.1 - - [05/Mar/2026 22:18:43] "GET /profile HTTP/1.1" 200 -
+2026-03-05 22:18:51,419 - werkzeug - INFO - 127.0.0.1 - - [05/Mar/2026 22:18:51] "GET /dashboard HTTP/1.1" 200 -
+2026-03-05 22:18:53,093 - werkzeug - INFO - 127.0.0.1 - - [05/Mar/2026 22:18:53] "GET /goals HTTP/1.1" 200 -
+2026-03-05 22:19:33,106 - __main__ - INFO - Goal created for Dhanush: complete java intership
+2026-03-05 22:19:33,113 - werkzeug - INFO - 127.0.0.1 - - [05/Mar/2026 22:19:33] "[32mPOST /add_goal HTTP/1.1[0m" 302 -
+2026-03-05 22:19:33,124 - werkzeug - INFO - 127.0.0.1 - - [05/Mar/2026 22:19:33] "GET /goals HTTP/1.1" 200 -
+2026-03-05 22:20:24,010 - __main__ - INFO - Goal created for Dhanush: complete database intership
+2026-03-05 22:20:24,011 - werkzeug - INFO - 127.0.0.1 - - [05/Mar/2026 22:20:24] "[32mPOST /add_goal HTTP/1.1[0m" 302 -
+2026-03-05 22:20:24,021 - werkzeug - INFO - 127.0.0.1 - - [05/Mar/2026 22:20:24] "GET /goals HTTP/1.1" 200 -
+2026-03-05 22:20:44,442 - werkzeug - INFO - 127.0.0.1 - - [05/Mar/2026 22:20:44] "GET /dashboard HTTP/1.1" 200 -
+2026-03-05 22:21:53,057 - werkzeug - INFO - 127.0.0.1 - - [05/Mar/2026 22:21:53] "GET /profile HTTP/1.1" 200 -
+2026-03-05 22:21:54,506 - werkzeug - INFO - 127.0.0.1 - - [05/Mar/2026 22:21:54] "GET /dashboard HTTP/1.1" 200 -
+2026-03-05 22:21:55,570 - werkzeug - INFO - 127.0.0.1 - - [05/Mar/2026 22:21:55] "GET /goals HTTP/1.1" 200 -
+2026-03-05 22:22:01,284 - werkzeug - INFO - 127.0.0.1 - - [05/Mar/2026 22:22:01] "GET /dashboard HTTP/1.1" 200 -
+2026-03-05 22:22:02,584 - matplotlib.category - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-03-05 22:22:02,587 - matplotlib.category - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-03-05 22:22:02,950 - werkzeug - INFO - 127.0.0.1 - - [05/Mar/2026 22:22:02] "GET /chart?type=daily HTTP/1.1" 200 -
+2026-03-05 22:22:18,264 - werkzeug - INFO - 127.0.0.1 - - [05/Mar/2026 22:22:18] "GET /goals HTTP/1.1" 200 -
+2026-03-05 22:22:31,220 - werkzeug - INFO - 127.0.0.1 - - [05/Mar/2026 22:22:31] "GET /dashboard HTTP/1.1" 200 -
+2026-03-07 00:04:09,333 - __main__ - INFO - Database initialized successfully
+2026-03-07 00:04:09,391 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-07 00:04:09,391 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-07 00:04:09,393 - werkzeug - INFO -  * Restarting with stat
+2026-03-07 00:04:10,118 - __main__ - INFO - Database initialized successfully
+2026-03-07 00:04:10,143 - werkzeug - WARNING -  * Debugger is active!
+2026-03-07 00:04:10,146 - werkzeug - INFO -  * Debugger PIN: 918-173-332
+2026-03-07 00:04:12,748 - werkzeug - INFO - 127.0.0.1 - - [07/Mar/2026 00:04:12] "GET / HTTP/1.1" 200 -
+2026-03-07 00:04:12,976 - __main__ - WARNING - 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-07 00:04:12,980 - werkzeug - INFO - 127.0.0.1 - - [07/Mar/2026 00:04:12] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-03-07 00:04:16,994 - werkzeug - INFO - 127.0.0.1 - - [07/Mar/2026 00:04:16] "GET /signup HTTP/1.1" 200 -
+2026-03-07 00:04:44,997 - __main__ - WARNING - Duplicate username signup attempt: Dhanush
+2026-03-07 00:04:44,999 - werkzeug - INFO - 127.0.0.1 - - [07/Mar/2026 00:04:44] "[32mPOST /signup HTTP/1.1[0m" 302 -
+2026-03-07 00:04:45,009 - werkzeug - INFO - 127.0.0.1 - - [07/Mar/2026 00:04:45] "GET /signup HTTP/1.1" 200 -
+2026-03-07 00:06:18,909 - werkzeug - INFO - 127.0.0.1 - - [07/Mar/2026 00:06:18] "[32mPOST /signup HTTP/1.1[0m" 302 -
+2026-03-07 00:06:18,926 - werkzeug - INFO - 127.0.0.1 - - [07/Mar/2026 00:06:18] "GET /signup HTTP/1.1" 200 -
+2026-03-07 00:06:47,115 - __main__ - INFO - New user registered: darshan
+2026-03-07 00:06:47,116 - werkzeug - INFO - 127.0.0.1 - - [07/Mar/2026 00:06:47] "[32mPOST /signup HTTP/1.1[0m" 302 -
+2026-03-07 00:06:47,132 - werkzeug - INFO - 127.0.0.1 - - [07/Mar/2026 00:06:47] "GET / HTTP/1.1" 200 -
+2026-03-07 00:07:04,831 - __main__ - INFO - User logged in: darshan
+2026-03-07 00:07:04,837 - werkzeug - INFO - 127.0.0.1 - - [07/Mar/2026 00:07:04] "[32mPOST / HTTP/1.1[0m" 302 -
+2026-03-07 00:07:04,883 - werkzeug - INFO - 127.0.0.1 - - [07/Mar/2026 00:07:04] "GET /dashboard HTTP/1.1" 200 -
+2026-03-07 00:07:17,441 - werkzeug - INFO - 127.0.0.1 - - [07/Mar/2026 00:07:17] "GET /profile HTTP/1.1" 200 -
+2026-03-07 00:07:25,264 - werkzeug - INFO - 127.0.0.1 - - [07/Mar/2026 00:07:25] "GET /settings HTTP/1.1" 200 -
+2026-03-07 00:07:35,687 - werkzeug - INFO - 127.0.0.1 - - [07/Mar/2026 00:07:35] "GET /dashboard HTTP/1.1" 200 -
+2026-03-07 00:07:37,407 - werkzeug - INFO - 127.0.0.1 - - [07/Mar/2026 00:07:37] "[32mGET /chart?type=daily HTTP/1.1[0m" 302 -
+2026-03-07 00:07:37,421 - werkzeug - INFO - 127.0.0.1 - - [07/Mar/2026 00:07:37] "GET /dashboard HTTP/1.1" 200 -
+2026-03-07 00:07:40,189 - werkzeug - INFO - 127.0.0.1 - - [07/Mar/2026 00:07:40] "GET /profile HTTP/1.1" 200 -
+2026-03-07 00:07:41,370 - werkzeug - INFO - 127.0.0.1 - - [07/Mar/2026 00:07:41] "GET /dashboard HTTP/1.1" 200 -
+2026-03-07 00:07:42,377 - werkzeug - INFO - 127.0.0.1 - - [07/Mar/2026 00:07:42] "GET /goals HTTP/1.1" 200 -
+2026-03-07 00:07:43,939 - werkzeug - INFO - 127.0.0.1 - - [07/Mar/2026 00:07:43] "GET /dashboard HTTP/1.1" 200 -
+2026-03-07 00:07:49,825 - __main__ - INFO - User logged out: darshan
+2026-03-07 00:07:49,828 - werkzeug - INFO - 127.0.0.1 - - [07/Mar/2026 00:07:49] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-03-07 00:07:49,845 - werkzeug - INFO - 127.0.0.1 - - [07/Mar/2026 00:07:49] "GET / HTTP/1.1" 200 -
+2026-03-16 00:52:50,733 - __main__ - INFO - Database initialized successfully
+2026-03-16 00:52:50,804 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-16 00:52:50,804 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-16 00:52:50,806 - werkzeug - INFO -  * Restarting with stat
+2026-03-16 00:52:51,515 - __main__ - INFO - Database initialized successfully
+2026-03-16 00:52:51,533 - werkzeug - WARNING -  * Debugger is active!
+2026-03-16 00:52:51,550 - werkzeug - INFO -  * Debugger PIN: 388-575-538
+2026-03-16 00:52:56,131 - werkzeug - INFO - 127.0.0.1 - - [16/Mar/2026 00:52:56] "GET / HTTP/1.1" 200 -
+2026-03-16 00:52:56,268 - __main__ - WARNING - 404 error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-16 00:52:56,272 - werkzeug - INFO - 127.0.0.1 - - [16/Mar/2026 00:52:56] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-03-16 00:53:12,284 - __main__ - INFO - User logged in: Dhanush
+2026-03-16 00:53:12,285 - werkzeug - INFO - 127.0.0.1 - - [16/Mar/2026 00:53:12] "[32mPOST / HTTP/1.1[0m" 302 -
+2026-03-16 00:53:12,392 - werkzeug - INFO - 127.0.0.1 - - [16/Mar/2026 00:53:12] "GET /dashboard HTTP/1.1" 200 -
+2026-03-16 00:53:21,787 - __main__ - INFO - User logged out: Dhanush
+2026-03-16 00:53:21,789 - werkzeug - INFO - 127.0.0.1 - - [16/Mar/2026 00:53:21] "[32mGET /logout HTTP/1.1[0m" 302 -
+2026-03-16 00:53:21,796 - werkzeug - INFO - 127.0.0.1 - - [16/Mar/2026 00:53:21] "GET / HTTP/1.1" 200 -
+2026-03-16 00:53:34,826 - __main__ - INFO - User logged in: Dhanush
+2026-03-16 00:53:34,829 - werkzeug - INFO - 127.0.0.1 - - [16/Mar/2026 00:53:34] "[32mPOST / HTTP/1.1[0m" 302 -
+2026-03-16 00:53:34,838 - werkzeug - INFO - 127.0.0.1 - - [16/Mar/2026 00:53:34] "GET /dashboard HTTP/1.1" 200 -
+2026-03-16 00:53:39,640 - werkzeug - INFO - 127.0.0.1 - - [16/Mar/2026 00:53:39] "GET /profile HTTP/1.1" 200 -

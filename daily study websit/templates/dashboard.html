@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard - Study Tracker</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+<style>
+    :root {
+        --primary: #667eea;
+        --secondary: #764ba2;
+        --success: #2ecc71;
+        --warning: #f39c12;
+        --danger: #e74c3c;
+    }
+
+    body {
+        background-color: #f5f7fa;
+    }
+
+    body.dark-mode {
+        background-color: #1a1a1a;
+        color: #fff;
+    }
+
+    body.dark-mode .card,
+    body.dark-mode .table,
+    body.dark-mode .navbar {
+        background-color: #2d2d2d;
+        color: #fff;
+    }
+
+    body.dark-mode .table-bordered {
+        border-color: #444;
+    }
+
+    nav {
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .stat-card {
+        border: none;
+        border-radius: 10px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .stat-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+    }
+
+    .stat-number {
+        font-size: 32px;
+        font-weight: 700;
+        color: var(--primary);
+    }
+
+    .stat-label {
+        font-size: 14px;
+        color: #666;
+        margin-top: 5px;
+    }
+
+    body.dark-mode .stat-label {
+        color: #aaa;
+    }
+
+    .streak-badge {
+        background: linear-gradient(135deg, #f39c12, #e74c3c);
+        color: white;
+        padding: 8px 12px;
+        border-radius: 20px;
+        font-weight: 600;
+        font-size: 12px;
+    }
+
+    .form-card {
+        border: none;
+        border-radius: 10px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        margin-bottom: 30px;
+    }
+
+    .form-control, .form-select {
+        border-radius: 8px;
+        border: 1px solid #ddd;
+        padding: 10px;
+    }
+
+    .form-control:focus, .form-select:focus {
+        border-color: var(--primary);
+        box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+    }
+
+    body.dark-mode .form-control,
+    body.dark-mode .form-select {
+        background-color: #333;
+        border-color: #444;
+        color: #fff;
+    }
+
+    .btn-success {
+        background: linear-gradient(135deg, var(--primary), var(--secondary));
+        border: none;
+        font-weight: 600;
+    }
+
+    .btn-success:hover {
+        background: linear-gradient(135deg, #5568d3, #653a94);
+    }
+
+    .table {
+        border-collapse: collapse;
+    }
+
+    .table thead {
+        background-color: var(--primary);
+        color: white;
+    }
+
+    .table tbody tr:hover {
+        background-color: #f0f0f0;
+    }
+
+    body.dark-mode .table tbody tr:hover {
+        background-color: #333;
+    }
+
+    .btn-danger {
+        background-color: #e74c3c;
+        border: none;
+    }
+
+    .btn-danger:hover {
+        background-color: #c0392b;
+    }
+
+    .btn-info, .btn-warning {
+        border: none;
+        font-weight: 600;
+    }
+
+    .pagination {
+        justify-content: center;
+        margin-top: 30px;
+    }
+
+    .btn-navigation {
+        background: linear-gradient(135deg, var(--primary), var(--secondary));
+        color: white;
+        border: none;
+        border-radius: 8px;
+        font-weight: 600;
+        margin-right: 10px;
+    }
+
+    .btn-navigation:hover {
+        background: linear-gradient(135deg, #5568d3, #653a94);
+        color: white;
+        text-decoration: none;
+    }
+
+    .chart-container {
+        margin: 20px 0;
+    }
+
+    h4, h5 {
+        color: var(--primary);
+        font-weight: 700;
+    }
+
+    body.dark-mode h4,
+    body.dark-mode h5 {
+        color: #667eea;
+    }
+</style>
+</head>
+
+<body id="body">
+
+<!-- Navigation Bar -->
+<nav class="navbar navbar-dark bg-dark px-3 sticky-top">
+    <span class="navbar-brand mb-0 h1">📊 Study Tracker</span>
+
+    <div class="d-flex align-items-center gap-2">
+        <span class="navbar-text me-3">👋 Welcome, <strong>{{ user }}</strong></span>
+        <button class="btn btn-secondary btn-sm" onclick="toggleDarkMode()" title="Toggle Dark Mode">
+            <i class="bi bi-moon-stars"></i>
+        </button>
+        <a href="/profile" class="btn btn-info btn-sm">
+            <i class="bi bi-person"></i> Profile
+        </a>
+        <a href="/goals" class="btn btn-warning btn-sm">
+            <i class="bi bi-target"></i> Goals
+        </a>
+        <a href="/chart?type=daily" class="btn btn-info btn-sm">
+            <i class="bi bi-graph-up"></i> Chart
+        </a>
+        <a href="/logout" class="btn btn-danger btn-sm">
+            <i class="bi bi-box-arrow-right"></i> Logout
+        </a>
+    </div>
+</nav>
+
+<div class="container mt-4">
+
+    <!-- Flash Messages -->
+    {% with messages = get_flashed_messages(with_categories=true) %}
+        {% if messages %}
+            {% for category, message in messages %}
+                <div class="alert alert-{{ category }} alert-dismissible fade show" role="alert">
+                    {{ message }}
+                    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                </div>
+            {% endfor %}
+        {% endif %}
+    {% endwith %}
+
+    <!-- Statistics Row -->
+    <div class="row mb-4">
+        <div class="col-md-3 mb-3">
+            <div class="card stat-card p-3">
+                <div class="stat-number">{{ total_hours }}</div>
+                <div class="stat-label">Total Hours</div>
+            </div>
+        </div>
+        <div class="col-md-3 mb-3">
+            <div class="card stat-card p-3">
+                <div class="stat-number">{{ study_days }}</div>
+                <div class="stat-label">Days Studied</div>
+            </div>
+        </div>
+        <div class="col-md-3 mb-3">
+            <div class="card stat-card p-3">
+                <div class="stat-number">{{ total_topics }}</div>
+                <div class="stat-label">Topics Covered</div>
+            </div>
+        </div>
+        <div class="col-md-3 mb-3">
+            <div class="card stat-card p-3">
+                <div class="stat-number">{{ avg_hours }}</div>
+                <div class="stat-label">Avg Hours/Day</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Stats Row 2 -->
+    <div class="row mb-4">
+        <div class="col-md-6">
+            <div class="card p-3">
+                <div class="row align-items-center">
+                    <div class="col">
+                        <div style="font-size: 14px; color: #666;">Daily Goal</div>
+                        <div style="font-size: 24px; font-weight: bold; color: var(--primary);">{{ daily_goal }} hours</div>
+                    </div>
+                    <div class="col-auto">
+                        <div style="font-size: 36px;">🎯</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="card p-3">
+                <div class="row align-items-center">
+                    <div class="col">
+                        <div style="font-size: 14px; color: #666;">Study Streak</div>
+                        <div style="font-size: 24px; font-weight: bold; color: #e74c3c;">{{ streak }} days</div>
+                    </div>
+                    <div class="col-auto">
+                        <div style="font-size: 36px;">🔥</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Add Study Form -->
+    <div class="card form-card p-4">
+        <h5>➕ Add Study Session</h5>
+        <form method="POST">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}"/>
+            <div class="row g-2">
+                <div class="col-md-5">
+                    <input name="topic" class="form-control" placeholder="Study Topic (e.g., Python Basics)" required>
+                </div>
+                <div class="col-md-4">
+                    <input name="hours" type="number" step="0.5" class="form-control" placeholder="Hours studied" min="0.5" max="24" required>
+                </div>
+                <div class="col-md-3">
+                    <button type="submit" class="btn btn-success w-100">
+                        <i class="bi bi-plus-lg"></i> Save Session
+                    </button>
+                </div>
+            </div>
+        </form>
+    </div>
+
+    <!-- Chart Links -->
+    <div class="mb-4 d-flex gap-2">
+        <a href="/chart?type=daily" class="btn btn-navigation">
+            <i class="bi bi-bar-chart"></i> Daily
+        </a>
+        <a href="/chart?type=weekly" class="btn btn-navigation">
+            <i class="bi bi-calendar-week"></i> Weekly
+        </a>
+        <a href="/chart?type=monthly" class="btn btn-navigation">
+            <i class="bi bi-calendar"></i> Monthly
+        </a>
+        <a href="/chart?type=topic" class="btn btn-navigation">
+            <i class="bi bi-tags"></i> By Topic
+        </a>
+        <a href="/export" class="btn btn-navigation">
+            <i class="bi bi-download"></i> Export CSV
+        </a>
+        <a href="/settings" class="btn btn-navigation">
+            <i class="bi bi-gear"></i> Settings
+        </a>
+    </div>
+
+    <!-- Study Records Table -->
+    <div class="card form-card p-0">
+        <div class="card-header bg-primary text-white">
+            <h5 class="mb-0">📚 Study Records</h5>
+        </div>
+        <div class="table-responsive">
+            <table class="table table-hover mb-0">
+                <thead class="table-dark">
+                    <tr>
+                        <th>Date</th>
+                        <th>Topic</th>
+                        <th>Hours</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% if records %}
+                        {% for record in records %}
+                            <tr>
+                                <td>{{ record[2] }}</td>
+                                <td>{{ record[3] }}</td>
+                                <td><strong>{{ record[4] }}</strong>h</td>
+                                <td>
+                                    <a href="/delete/{{ record[0] }}" class="btn btn-danger btn-sm" onclick="return confirm('Delete this record?');">
+                                        <i class="bi bi-trash"></i> Delete
+                                    </a>
+                                </td>
+                            </tr>
+                        {% endfor %}
+                    {% else %}
+                        <tr>
+                            <td colspan="4" class="text-center text-muted py-4">
+                                No study records yet. Start by adding your first session! 📖
+                            </td>
+                        </tr>
+                    {% endif %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- Pagination -->
+    {% if total_pages > 1 %}
+        <nav aria-label="Page navigation">
+            <ul class="pagination">
+                {% if page > 1 %}
+                    <li class="page-item">
+                        <a class="page-link" href="/dashboard?page=1">First</a>
+                    </li>
+                    <li class="page-item">
+                        <a class="page-link" href="/dashboard?page={{ page - 1 }}">Previous</a>
+                    </li>
+                {% endif %}
+
+                {% for p in range(1, total_pages + 1) %}
+                    {% if p == page %}
+                        <li class="page-item active">
+                            <span class="page-link">{{ p }}</span>
+                        </li>
+                    {% else %}
+                        <li class="page-item">
+                            <a class="page-link" href="/dashboard?page={{ p }}">{{ p }}</a>
+                        </li>
+                    {% endif %}
+                {% endfor %}
+
+                {% if page < total_pages %}
+                    <li class="page-item">
+                        <a class="page-link" href="/dashboard?page={{ page + 1 }}">Next</a>
+                    </li>
+                    <li class="page-item">
+                        <a class="page-link" href="/dashboard?page={{ total_pages }}">Last</a>
+                    </li>
+                {% endif %}
+            </ul>
+        </nav>
+    {% endif %}
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+    // Dark mode toggle
+    function toggleDarkMode() {
+        const body = document.getElementById('body');
+        const isDark = body.classList.toggle('dark-mode');
+        localStorage.setItem('darkMode', isDark);
+    }
+
+    // Load dark mode preference
+    window.addEventListener('DOMContentLoaded', function() {
+        if (localStorage.getItem('darkMode') === 'true') {
+            document.getElementById('body').classList.add('dark-mode');
+        }
+
+        // Auto-dismiss alerts
+        setTimeout(() => {
+            const alerts = document.querySelectorAll('.alert');
+            alerts.forEach(alert => {
+                const bsAlert = new bootstrap.Alert(alert);
+                setTimeout(() => bsAlert.close(), 5000);
+            });
+        }, 100);
+    });
+</script>
+
+</body>
+</html>

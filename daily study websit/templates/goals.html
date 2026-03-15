@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Goals - Study Tracker</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+<style>
+    :root {
+        --primary: #667eea;
+        --secondary: #764ba2;
+        --success: #2ecc71;
+        --warning: #f39c12;
+    }
+
+    body {
+        background-color: #f5f7fa;
+    }
+
+    body.dark-mode {
+        background-color: #1a1a1a;
+        color: #fff;
+    }
+
+    .card {
+        border: none;
+        border-radius: 12px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+    }
+
+    body.dark-mode .card {
+        background-color: #2d2d2d;
+        color: #fff;
+    }
+
+    h4, h5 {
+        color: var(--primary);
+        font-weight: 700;
+    }
+
+    body.dark-mode h4,
+    body.dark-mode h5 {
+        color: #667eea;
+    }
+
+    .form-control, .form-select {
+        border-radius: 8px;
+        border: 1px solid #ddd;
+    }
+
+    .form-control:focus, .form-select:focus {
+        border-color: var(--primary);
+        box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+    }
+
+    body.dark-mode .form-control,
+    body.dark-mode .form-select {
+        background-color: #333;
+        border-color: #444;
+        color: #fff;
+    }
+
+    .btn-success {
+        background: linear-gradient(135deg, var(--primary), var(--secondary));
+        border: none;
+        font-weight: 600;
+    }
+
+    .btn-success:hover {
+        background: linear-gradient(135deg, #5568d3, #653a94);
+    }
+
+    .btn-danger {
+        background-color: #e74c3c;
+        border: none;
+    }
+
+    .btn-danger:hover {
+        background-color: #c0392b;
+    }
+
+    .goal-card {
+        padding: 20px;
+        border-left: 5px solid var(--primary);
+    }
+
+    .goal-card.completed {
+        border-left-color: var(--success);
+        opacity: 0.7;
+    }
+
+    .goal-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 15px;
+    }
+
+    .goal-title {
+        font-size: 18px;
+        font-weight: bold;
+    }
+
+    .goal-badge {
+        display: inline-block;
+        padding: 4px 8px;
+        border-radius: 4px;
+        font-size: 12px;
+        font-weight: 600;
+    }
+
+    .badge-active {
+        background-color: var(--success);
+        color: white;
+    }
+
+    .badge-progress {
+        background-color: var(--warning);
+        color: white;
+    }
+
+    .progress-bar {
+        background-color: var(--primary);
+    }
+
+    .goal-hours {
+        font-size: 14px;
+        color: #666;
+        margin-top: 10px;
+    }
+
+    body.dark-mode .goal-hours {
+        color: #aaa;
+    }
+
+    .goal-deadline {
+        font-size: 12px;
+        color: #999;
+        margin-top: 10px;
+    }
+
+    body.dark-mode .goal-deadline {
+        color: #777;
+    }
+
+    nav {
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .empty-state {
+        text-align: center;
+        padding: 60px 20px;
+    }
+
+    .empty-state-icon {
+        font-size: 80px;
+        margin-bottom: 20px;
+    }
+</style>
+</head>
+
+<body id="body">
+
+<nav class="navbar navbar-dark bg-dark px-3">
+    <span class="navbar-brand">🎯 Study Goals</span>
+    <div>
+        <a href="/dashboard" class="btn btn-info btn-sm">← Back to Dashboard</a>
+        <a href="/logout" class="btn btn-danger btn-sm">Logout</a>
+    </div>
+</nav>
+
+<div class="container mt-4">
+
+    {% with messages = get_flashed_messages(with_categories=true) %}
+        {% if messages %}
+            {% for category, message in messages %}
+                <div class="alert alert-{{ category }} alert-dismissible fade show" role="alert">
+                    {{ message }}
+                    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                </div>
+            {% endfor %}
+        {% endif %}
+    {% endwith %}
+
+    <!-- Add New Goal Form -->
+    <div class="card p-4 mb-4">
+        <h5 class="mb-4">➕ Create a New Goal</h5>
+        
+        <form method="POST" action="/add_goal">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}"/>
+            <div class="row g-3">
+                <div class="col-md-6">
+                    <label class="form-label"><strong>Goal Name</strong></label>
+                    <input type="text" name="goal_name" class="form-control" 
+                           placeholder="e.g., Complete Python Course" required>
+                </div>
+
+                <div class="col-md-3">
+                    <label class="form-label"><strong>Target Hours</strong></label>
+                    <input type="number" name="target_hours" class="form-control" 
+                           placeholder="100" step="0.5" min="1" required>
+                </div>
+
+                <div class="col-md-3">
+                    <label class="form-label"><strong>Deadline</strong></label>
+                    <input type="date" name="deadline" class="form-control">
+                </div>
+
+                <div class="col-md-12">
+                    <button type="submit" class="btn btn-success w-100">
+                        <i class="bi bi-plus-lg"></i> Create Goal
+                    </button>
+                </div>
+            </div>
+        </form>
+    </div>
+
+    <!-- Goals List -->
+    {% if goals %}
+        <div class="row">
+            {% for goal in goals %}
+                <div class="col-md-6 mb-4">
+                    <div class="card goal-card">
+                        <div class="goal-header">
+                            <div class="goal-title">{{ goal[1] }}</div>
+                            <span class="goal-badge badge-active">
+                                <i class="bi bi-target"></i> Active
+                            </span>
+                        </div>
+
+                        <div class="goal-hours">
+                            <strong>Target:</strong> {{ goal[2] }} hours
+                        </div>
+
+                        {% if goal[3] %}
+                            <div class="goal-deadline">
+                                <strong>Deadline:</strong> {{ goal[3] }}
+                            </div>
+                        {% endif %}
+
+                        <div class="d-grid gap-2 mt-3">
+                            <a href="/delete_goal/{{ goal[0] }}" class="btn btn-danger btn-sm" 
+                               onclick="return confirm('Delete this goal?');">
+                                <i class="bi bi-trash"></i> Delete Goal
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            {% endfor %}
+        </div>
+    
+    {% else %}
+        <!-- Empty State -->
+        <div class="card p-5">
+            <div class="empty-state">
+                <div class="empty-state-icon">🎯</div>
+                <h4>No Goals Yet</h4>
+                <p class="text-muted mb-4">Start by creating your first study goal above!</p>
+                <p class="text-muted">Goals help you stay motivated and track progress towards specific learning objectives.</p>
+            </div>
+        </div>
+    {% endif %}
+
+    <!-- Goal Tips -->
+    <div class="card p-4 mt-4">
+        <h5>💡 Tips for Effective Goals</h5>
+        <ul>
+            <li><strong>SMART Goals:</strong> Make goals Specific, Measurable, Achievable, Relevant, and Time-bound</li>
+            <li><strong>Track Progress:</strong> Regularly add study sessions to measure progress toward your goals</li>
+            <li><strong>Break It Down:</strong> Large goals are easier to achieve when broken into smaller milestones</li>
+            <li><strong>Stay Consistent:</strong> Small daily progress compounds into significant achievements</li>
+            <li><strong>Review Regularly:</strong> Check your progress weekly and adjust goals if needed</li>
+        </ul>
+    </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+    // Auto-dismiss alerts
+    setTimeout(() => {
+        const alerts = document.querySelectorAll('.alert');
+        alerts.forEach(alert => {
+            const bsAlert = new bootstrap.Alert(alert);
+            setTimeout(() => bsAlert.close(), 5000);
+        });
+    }, 100);
+</script>
+
+</body>
+</html>

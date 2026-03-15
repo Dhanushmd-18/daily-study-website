@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Study Tracker - Dashboard</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+
+<style>
+    :root {
+        --primary: #667eea;
+        --secondary: #764ba2;
+    }
+
+    body {
+        background-color: #f5f7fa;
+    }
+
+    body.dark {
+        background-color: #1a1a1a;
+        color: white;
+    }
+
+    body.dark .card {
+        background-color: #2d2d2d;
+        color: white;
+    }
+
+    body.dark .table {
+        background-color: #2d2d2d;
+        color: white;
+    }
+
+    body.dark .table-dark {
+        background-color: #1a1a1a;
+    }
+
+    nav {
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .btn-success {
+        background: linear-gradient(135deg, var(--primary), var(--secondary));
+        border: none;
+        font-weight: 600;
+    }
+
+    .btn-success:hover {
+        background: linear-gradient(135deg, #5568d3, #653a94);
+    }
+
+    .form-card {
+        border: none;
+        border-radius: 10px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        margin-bottom: 30px;
+    }
+
+    .form-control {
+        border-radius: 8px;
+        border: 1px solid #ddd;
+    }
+
+    .form-control:focus {
+        border-color: var(--primary);
+        box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+    }
+
+    body.dark .form-control {
+        background-color: #333;
+        border-color: #444;
+        color: #fff;
+    }
+
+    h4 {
+        color: var(--primary);
+        font-weight: 700;
+    }
+
+    body.dark h4 {
+        color: #667eea;
+    }
+
+    .btn-danger {
+        background-color: #e74c3c;
+        border: none;
+    }
+
+    .btn-danger:hover {
+        background-color: #c0392b;
+    }
+</style>
+
+</head>
+
+<body class="bg-light" id="body">
+
+<!-- Navigation -->
+<nav class="navbar navbar-dark bg-dark px-3">
+    <span class="navbar-brand">📘 Study Tracker</span>
+
+    <div>
+        <button class="btn btn-secondary btn-sm" onclick="toggleDark()">🌙</button>
+        <a href="/profile" class="btn btn-info btn-sm">
+            <i class="bi bi-person"></i> Profile
+        </a>
+        <a href="/goals" class="btn btn-warning btn-sm">
+            <i class="bi bi-target"></i> Goals
+        </a>
+        <a href="/chart?type=daily" class="btn btn-info btn-sm">
+            <i class="bi bi-graph-up"></i> Chart
+        </a>
+        <a href="/logout" class="btn btn-danger btn-sm">Logout</a>
+    </div>
+</nav>
+
+<div class="container mt-4">
+
+    <!-- Flash Messages -->
+    {% with messages = get_flashed_messages(with_categories=true) %}
+        {% if messages %}
+            {% for category, message in messages %}
+                <div class="alert alert-{{ category }} alert-dismissible fade show" role="alert">
+                    {{ message }}
+                    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                </div>
+            {% endfor %}
+        {% endif %}
+    {% endwith %}
+
+    <!-- Add Study Form -->
+    <div class="card form-card p-4">
+        <h4>➕ Add Study Session</h4>
+
+        <form method="POST">
+            <div class="row">
+                <div class="col-md-5">
+                    <input name="topic" class="form-control" placeholder="Study Topic" required>
+                </div>
+
+                <div class="col-md-3">
+                    <input name="hours" type="number" step="0.5" class="form-control" placeholder="Hours" min="0.5" max="24" required>
+                </div>
+
+                <div class="col-md-4">
+                    <button type="submit" class="btn btn-success w-100">
+                        <i class="bi bi-plus-lg"></i> Save Session
+                    </button>
+                </div>
+            </div>
+        </form>
+    </div>
+
+    <!-- Action Buttons -->
+    <div class="d-flex justify-content-between mb-3">
+        <h4>📊 Study Records</h4>
+        <div class="gap-2 d-flex">
+            <a href="/chart?type=daily" class="btn btn-primary btn-sm">View Chart</a>
+            <a href="/export" class="btn btn-success btn-sm">Export CSV</a>
+        </div>
+    </div>
+
+    <!-- Records Table -->
+    <div class="card form-card p-0">
+        <div class="table-responsive">
+            <table class="table table-hover mb-0">
+                <thead class="table-dark">
+                    <tr>
+                        <th>Date</th>
+                        <th>Topic</th>
+                        <th>Hours</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for record in records %}
+                        <tr>
+                            <td>{{ record[1] }}</td>
+                            <td>{{ record[2] }}</td>
+                            <td><strong>{{ record[3] }}</strong>h</td>
+                            <td>
+                                <a href="/delete/{{ record[0] }}" class="btn btn-danger btn-sm" onclick="return confirm('Delete?');">
+                                    <i class="bi bi-trash"></i> Delete
+                                </a>
+                            </td>
+                        </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+    function toggleDark() {
+        document.body.classList.toggle("dark");
+        localStorage.setItem('darkMode', document.body.classList.contains('dark'));
+    }
+
+    if (localStorage.getItem('darkMode') === 'true') {
+        document.body.classList.add('dark');
+    }
+</script>
+
+</body>
+</html>
